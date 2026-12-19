@@ -33,7 +33,8 @@ jobs:
         run: npm run build
         env:
           # e.g. "/everyday-hub/" for https://<user>.github.io/everyday-hub/
-          BASE_PATH: /${{ github.event.repository.name }}/
+          # BASE_PATH: /${{ github.event.repository.name }}/  commenting this line for custom domain
+          BASE_PATH: /
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
