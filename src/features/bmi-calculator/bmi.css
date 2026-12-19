@@ -1,0 +1,45 @@
+/* BMI Calculator – feature-scoped styles. */
+.bmi .unit-select { flex: 0 0 auto; width: 6.5rem; }
+@media (max-width: 420px) { .bmi .unit-select { width: 6rem; } }
+.bmi .input-group > .form-control { min-width: 0; }
+.bmi .form-control, .bmi .form-select { padding-top: 0.65rem; padding-bottom: 0.65rem; }
+
+.gauge-wrap { max-width: 30rem; margin: 0 auto 0.5rem; }
+.gauge { width: 100%; height: auto; display: block; overflow: visible; }
+.gauge__segment { opacity: 0.88; transition: opacity 0.3s ease, stroke-width 0.3s ease; }
+.gauge:not(.gauge--active) .gauge__segment { opacity: 0.55; }
+.gauge__segment.is-active { opacity: 1; }
+.gauge__segment:hover { opacity: 1; }
+.gauge__tick { font-size: 7px; font-weight: 600; fill: #475569; }
+.gauge__needle {
+  transform-origin: 100px 100px;
+  transition: transform 1s cubic-bezier(0.34, 1.35, 0.5, 1);
+  fill: #0f172a;
+  filter: drop-shadow(0 1px 1.5px rgba(15, 23, 42, 0.35));
+}
+.gauge:not(.gauge--active) .gauge__needle { fill: #94a3b8; }
+.gauge__hub { fill: #0f172a; stroke: #fff; stroke-width: 2.5; }
+.gauge:not(.gauge--active) .gauge__hub { fill: #94a3b8; }
+
+.result__empty { text-align: center; color: var(--eh-muted); margin: 0.5rem 0 0; }
+.result__main { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.result__label { color: var(--eh-muted); font-weight: 600; font-size: 0.9rem; display: flex; gap: 0.4rem; align-items: center; }
+.result__value { font-size: clamp(2.6rem, 8vw, 3.6rem); font-weight: 800; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.result { animation: fade-up 0.35s ease both; }
+.category-badge { background: var(--cat); color: #fff; font-weight: 700; padding: 0.55rem 1.1rem; border-radius: 999px; font-size: 1.05rem; box-shadow: 0 6px 16px color-mix(in srgb, var(--cat) 35%, transparent); }
+.result__interpretation { margin: 1rem 0; font-size: 1.02rem; }
+.result__facts { display: grid; gap: 0.6rem; margin: 0; }
+.result__facts > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0.9rem; background: var(--eh-bg); border-radius: 0.7rem; flex-wrap: wrap; }
+.result__facts dt { font-weight: 600; color: var(--eh-muted); display: flex; gap: 0.4rem; align-items: center; }
+.result__facts dd { margin: 0; font-weight: 700; text-align: right; }
+
+.disclaimer { background: #fffbeb; border: 1px solid #fcd34d; border-left-width: 5px; color: #78350f; border-radius: 0.75rem; padding: 0.9rem 1.1rem; }
+
+.formula { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #eef2ff; color: var(--eh-primary-dark); padding: 0.85rem 1rem; border-radius: 0.7rem; font-weight: 600; margin-bottom: 0.75rem; overflow-x: auto; }
+.formula--alt { background: var(--eh-bg); color: var(--eh-ink); font-weight: 500; font-size: 0.9rem; }
+
+.ref-table { --bs-table-bg: transparent; margin-bottom: 0; }
+.ref-table th, .ref-table td { padding: 0.7rem 0.6rem; }
+.ref-table tbody th { font-weight: 600; white-space: nowrap; }
+.ref-table td { font-variant-numeric: tabular-nums; }
+.ref-table .dot { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 50%; margin-right: 0.55rem; }
