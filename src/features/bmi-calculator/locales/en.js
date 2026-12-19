@@ -1,0 +1,106 @@
+/** English messages for the BMI Calculator (registered under the "bmi" namespace). */
+export default {
+  name: 'BMI Calculator',
+  description: 'Calculate your Body Mass Index in kilograms or pounds, centimetres or feet and inches, and see where you fall on the scale.',
+  units: { kg: 'kg', lb: 'lb', cm: 'cm', in: 'in', ft: 'ft', ftin: 'ft + in', kgName: 'Kilograms (kg)', lbName: 'Pounds (lb)', cmName: 'Centimetres (cm)', inName: 'Inches (in)', ftinName: 'Feet and inches (ft, in)' },
+  form: {
+    title: 'Your measurements',
+    weight: 'Weight',
+    height: 'Height',
+    weightUnit: 'Weight unit',
+    heightUnit: 'Height unit',
+    weightTip: 'Your body weight in kilograms, for example 70. You can switch to pounds; your entry is converted automatically.',
+    weightTipLb: 'Your body weight in pounds, for example 154. You can switch to kilograms; your entry is converted automatically.',
+    heightTip: 'Your height without shoes, in centimetres, for example 170. Choose “ft + in” to enter feet and inches instead; your entry is converted automatically.',
+    heightTipFtin: 'Your height without shoes as whole feet plus inches, for example 5 ft 7 in (inches can be 0 up to just under 12). Choose “cm” to enter centimetres instead; your entry is converted automatically.',
+    weightPlaceholder: 'e.g. 70',
+    weightPlaceholderLb: 'e.g. 154',
+    heightPlaceholder: 'e.g. 170',
+    feet: 'Feet',
+    inches: 'Inches',
+    feetPlaceholder: 'e.g. 5',
+    inchesPlaceholder: 'e.g. 7',
+    calculate: 'Calculate',
+    reset: 'Reset',
+    standard: 'Classification standard',
+    help: 'More information',
+  },
+  errors: {
+    required: 'Please enter your {field}.',
+    notNumber: 'Your {field} must be a number, for example 70 or 70.5.',
+    negative: 'Your {field} cannot be negative.',
+    zero: 'Your {field} must be greater than zero.',
+    feetWhole: 'Feet must be a whole number, for example 5. Use the inches box for the rest.',
+    inchesRange: 'Inches must be from 0 up to (but not including) 12.',
+    tooLow: 'That {field} looks too low. Please enter a value of at least {min}.',
+    tooHigh: 'That {field} looks too high. Please enter a value of at most {max}.',
+    summary: 'Please correct the highlighted fields.',
+  },
+  results: {
+    title: 'Your result',
+    empty: 'Enter your weight and height, then choose Calculate to see your BMI.',
+    bmi: 'Your BMI',
+    bmiTip: 'Body Mass Index: your weight in kilograms divided by your height in metres squared.',
+    classification: 'Classification',
+    healthyRange: 'Healthy BMI range',
+    healthyRangeTip: 'The BMI range the selected standard considers healthy for adults.',
+    healthyWeight: 'Healthy weight for your height',
+    standardUsed: 'Standard used',
+  },
+  gauge: {
+    empty: 'BMI gauge. Calculate your BMI to see the needle move.',
+    value: 'BMI gauge: your BMI is {bmi}, classified as {category}.',
+  },
+  range: { below: 'Below {value}', above: '{value} and above' },
+  categories: {
+    underweight: {
+      label: 'Underweight',
+      interpretation:
+        'Your BMI is below the healthy range. This can mean you are not getting enough nourishment, or it may relate to other health factors. Consider talking to a healthcare professional.',
+    },
+    normal: {
+      label: 'Normal Weight',
+      interpretation: 'Your BMI is within the healthy range for adults. Keep up balanced eating and regular physical activity.',
+    },
+    overweight: {
+      label: 'Overweight',
+      interpretation:
+        'Your BMI is above the healthy range. Small, sustainable changes to diet and activity can help. A healthcare professional can give personal advice.',
+    },
+    obesity: {
+      label: 'Obesity',
+      interpretation:
+        'Your BMI is well above the healthy range, which is associated with higher health risks. Consider speaking with a healthcare professional about personalised support.',
+    },
+  },
+  standards: {
+    who: {
+      name: 'WHO international adult standard',
+      source: 'World Health Organization adult BMI classification',
+    },
+  },
+  formula: {
+    title: 'How BMI is calculated',
+    intro: 'BMI relates your weight to your height. It is calculated with this formula:',
+    metric: 'BMI = weight (kg) ÷ height (m)²',
+    imperial: 'In pounds and inches: BMI ≈ 703 × weight (lb) ÷ height (in)²',
+    example: 'Example: 70 kg and 170 cm (1.70 m) → 70 ÷ (1.70 × 1.70) = 70 ÷ 2.89 = 24.22',
+    note: 'Results are rounded to two decimal places. Categories are decided on the exact value, before rounding.',
+  },
+  table: {
+    title: 'Weight ranges by BMI category',
+    intro: 'Illustrative weight ranges for an adult who is {height} tall.',
+    weightUnit: 'Weight unit',
+    heightUnit: 'Height unit',
+    category: 'Category',
+    bmi: 'BMI',
+    weight: 'Weight ({unit})',
+    caption: 'Read-only reference: BMI categories and the matching weights at {height}.',
+    note: 'Upper limits are exclusive: a weight equal to the upper limit belongs to the next category. Changing the height unit only changes how the reference height is displayed.',
+    tip: 'Pick any combination of units. Values are converted automatically; the table is read-only.',
+  },
+  disclaimer: {
+    title: 'Medical disclaimer',
+    text: 'BMI is a screening tool, not a diagnosis. It does not measure body fat directly and does not account for age, sex, muscle mass, ethnicity or medical conditions. Always consult a qualified healthcare professional before making health decisions.',
+  },
+};
