@@ -7,7 +7,7 @@ import { defineConfig } from 'vite';
  * Routing is hash-based, so no server rewrite rules are needed on either.
  */
 export default defineConfig({
-  base: process.env.BASE_PATH || './',
+  base: process.env.BASE_PATH || '/',
   build: { outDir: 'dist', sourcemap: false },
   test: {
     environment: 'jsdom',
